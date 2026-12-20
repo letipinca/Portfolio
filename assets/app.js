@@ -267,6 +267,10 @@
     window.scrollTo({ top: 0 });
   }
 
+  Array.prototype.slice.call(document.querySelectorAll("[data-open-detail]")).forEach(function (el) {
+    el.addEventListener("click", function () { openDetail(el.dataset.openDetail); });
+  });
+
   document.querySelector("[data-detail-back]").addEventListener("click", function () {
     showSection("work");
   });

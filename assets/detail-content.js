@@ -10,6 +10,43 @@
    subtitle   : optional italic line under the title
    brands[]   : rendered as "Name. Name. Name." under the descriptor (no label) */
 window.DETAIL_CONTENT = {
+  uaepilot: {
+    banner: "Business Intelligence & Strategic Reasoning",
+    title: "Aquaelle UAE Hospitality Retail Pilot: Planning a Luxury Market Entry",
+    type: "Academic Project",
+    projectDate: "Nov 2026",
+    pdfs: [],
+    keywords: [
+      "Project planning",
+      "Critical path & stage-gates",
+      "Budget & risk control",
+      "Luxury hospitality retail"
+    ],
+    brands: ["Aquaelle"],
+    blocks: [
+      { h: "The Brief & Problem Space" },
+      { p: "Aquaelle is a Swiss label of modest, sustainable luxury swimwear, made in Europe from regenerated ECONYL® nylon and sold mainly online. At CHF 160 to 500 per piece, two barriers hold back purchases: customers cannot judge the fit, and they cannot feel the fabric. In October 2026 the brand shifted its priority from content-led awareness to sales and retail partnerships." },
+      { p: "The central question: how does a small, founder-led brand open a physical sales channel abroad without betting the company on it?" },
+      { h: "Research & Rationale" },
+      { p: "Three choices shaped the plan, each tested against an alternative. The market: the United Arab Emirates, because modest luxury is mainstream there, resorts are concentrated in a small area, and the October-to-April high season runs opposite the European summer, giving Aquaelle sales when its home market is quiet. The channel: luxury hotels, resorts and beach clubs rather than department stores or marketplaces, because guests are already in a resort mindset and boutiques stock few brands, which allows a low-volume entry. The format: a time-limited pilot rather than a full launch, because it caps financial exposure while producing evidence." },
+      { p: "The method follows the same logic. Goals and methods are well defined and the season opening on 1 October 2027 cannot move, so a predictive Waterfall plan with stage-gates fits better than an agile one. The only uncertain variable, which partners will sign, is isolated in the first phase and closed by a gate before any production money is committed." },
+      { v: { src: "img/uae-wbs.jpg", alt: "Three-level work breakdown structure of the Aquaelle UAE Hospitality Retail Pilot", caption: "Visual 1. Three-level work breakdown structure: six deliverables, each broken into work packages that close with a verifiable artifact." } },
+      { h: "Proposed Solution" },
+      { p: "The pilot places modular Aquaelle corners in three to four luxury properties in Dubai and Abu Dhabi for the 2027/28 season. Each element answers a specific customer problem: try-on cabanas and full looks on mannequins for fit doubt, fabric swatches and trained partner staff for the touch barrier, a \"Designed in Switzerland · Made in Europe\" plaque and a storytelling guide for the brand's credentials. Import route, compliant labels and an AED price list are resolved before any stock is shipped." },
+      { p: "The plan runs for 65 weeks, from March 2027 to May 2028, across seven phases. Each phase closes with a gate that has entry and exit criteria, a signed artifact and a named approver. The critical path runs through partner agreements, kit design, fixture production, customs, installation and launch, protected by a four-week buffer before the season opens." },
+      { v: { src: "img/uae-gantt.jpg", alt: "Gantt chart with critical path, milestones and contingency buffer", caption: "Visual 2. Gantt chart: critical path in red, float in grey, milestones and the four-week contingency buffer before the 1 October 2027 opening." } },
+      { h: "Budget, Risk & Measurable Results" },
+      { p: "The pilot requires 145 person-days and a total budget of CHF 147,550, reserves included. Funding is released in three tranches tied to gates, so that production money is committed only after at least three partners have signed." },
+      { v: { src: "img/uae-budget.jpg", alt: "Time-phased cost baseline and funding tranches", narrow: true, caption: "Visual 3. Time-phased cost baseline: cumulative spend against the three funding tranches released at Gates 0, 1 and 4." } },
+      { p: "Success is measured against five SMART objectives: three to four signed placements by Gate 1 (May 2027); all corners trading by 1 October 2027; at least 60% sell-through of pilot stock by April 2028; a measurable base of new GCC customers, tracked through partner sales records and QR sign-ups; and an evaluation report that supports a go/no-go decision on scaling." },
+      { v: { src: "img/uae-value.jpg", alt: "Pilot value forecast across three sell-through scenarios", narrow: true, caption: "Visual 4. Pilot value forecast across low, target and high sell-through scenarios." } },
+      { p: "At the 60% target the pilot generates about CHF 17,280 in contribution. It is not designed to recover its set-up costs in one season, and the plan says so openly: its value is evidence. Each site breaks even on recurring costs at about 53% sell-through, and the fixtures can be reused in later seasons, which turns the first season into an investment in a repeatable channel." },
+      { h: "What This Project Shows" },
+      { p: "A plan is only as good as its control points. The most useful decision in this project was not the market or the format, but where to place the gates: putting the partner decision first means that every franc spent afterwards goes into a channel that already has buyers. It is the logic I bring to coordinating projects today: protect the date that cannot move, and release commitment only when the evidence is there." },
+      { html: '<p class="detail__cta"><em>Full case study available on request. &rarr; <a href="#contact" data-detail-contact>Contact</a></em></p>' }
+    ]
+  },
+
   nespresso: {
     banner: "Business Intelligence & Strategic Reasoning",
     title: "Brand Repositioning & Omnichannels Strategy: Nespresso",
@@ -18,11 +55,10 @@ window.DETAIL_CONTENT = {
     descriptor: "Brand repositioning — Premium FMCG — Consumer research",
     pdfs: [],
     keywords: [
-      "Brand repositioning for Gen Z acquisition",
-      "Market Research & Strategic Frameworks",
-      "Primary qualitative research (Nespresso CRC, Sion 2023)",
-      "Sustainability communication strategy",
-      "Omnichannel consumer journey mapping"
+      "Brand repositioning",
+      "Primary qualitative research",
+      "Sustainability communication",
+      "Omnichannel strategy"
     ],
     brands: ["Nespresso", "Lavazza", "Illy", "Dolce Gusto"],
     blocks: [
@@ -58,11 +94,10 @@ window.DETAIL_CONTENT = {
     projectDate: "Jun 2026",
     pdfs: [{ url: "files/the-socialite-family-strategic-plan.pdf", label: "Download PDF" }],
     keywords: [
-      "DNVB scalability strategy",
-      "Ecosystem Orchestration",
-      "Supply Chain & Operations",
-      "Change Management Frameworks",
-      "24-month phased implementation roadmap"
+      "DNVB scalability",
+      "Ecosystem orchestration",
+      "Operations design",
+      "24-month roadmap"
     ],
     brands: ["The Socialite Family"],
     blocks: [
@@ -97,13 +132,10 @@ window.DETAIL_CONTENT = {
     projectDate: "Apr 2026",
     pdfs: [{ url: "files/evt-limited-capital-efficiency.pdf", label: "Download PDF" }],
     keywords: [
-      "DCF financial modelling (18-year horizon)",
-      "WACC and CAPM calculation",
-      "Balanced Scorecard analysis",
-      "Competitive benchmarking (EVT vs. SiteMinder)",
-      "Operational automation strategy",
-      "Human capital re-deployment framework",
-      "Business case development and feasibility analysis"
+      "DCF modelling",
+      "Capital efficiency",
+      "Operational automation",
+      "Business case"
     ],
     brands: ["EVT Limited", "SiteMinder", "citizenM", "QC Terme"],
     blocks: [
@@ -139,11 +171,9 @@ window.DETAIL_CONTENT = {
     descriptor: "Trend forecasting — Luxury hospitality — Market intelligence — 2026",
     pdfs: [{ url: "files/the-art-of-less-slow-luxury-trend-report.pdf", label: "Download PDF" }],
     keywords: [
-      "Trend Forecasting & Intelligence",
-      "Luxury Hospitality Strategy",
-      "Luxury hospitality competitive landscape analysis",
-      "Editorial long-form writing",
-      "Market Research & Benchmarking"
+      "Trend forecasting",
+      "Luxury hospitality",
+      "Long-form editorial"
     ],
     brands: ["Zannier Hotels", "Bürgenstock Resort", "Castelfalfi", "Le Barn", "Four Seasons", "Aman"],
     blocks: [
@@ -168,13 +198,10 @@ window.DETAIL_CONTENT = {
       { url: "files/social-content-audit-presentation-undresscode.pdf", label: "Download slide deck" }
     ],
     keywords: [
-      "Instagram content performance analysis",
-      "Verbatim caption analysis and copy framework development",
-      "Visual system audit",
-      "Engagement data interpretation",
-      "Strategic content recommendations",
-      "Copy alternatives and brand voice development",
-      "Quantitative Competitor Benchmarking"
+      "Content performance analysis",
+      "Brand voice",
+      "Copy framework",
+      "Competitor benchmarking"
     ],
     brands: ["Undress Code", "Love Stories Intimates", "Cou Cou Intimates"],
     blocks: [
@@ -201,11 +228,9 @@ window.DETAIL_CONTENT = {
     descriptor: "Creator economy — Influencer marketing — Brand strategy — 2026",
     pdfs: [],
     keywords: [
-      "Creator economy analysis",
-      "Influencer partnership strategy",
-      "Audience trust & engagement metrics",
-      "Editorial column",
-      "Brand-creator brief development"
+      "Creator economy",
+      "Influencer strategy",
+      "Editorial column"
     ],
     brands: [],
     blocks: [
