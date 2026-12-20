@@ -128,7 +128,7 @@ img { max-width: 100%; display: block; }
 .section { display: none; }
 .section.is-active { display: block; }
 .section--home.is-active {
-  display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 56px; align-items: center;
+  display: grid; grid-template-columns: auto 280px; justify-content: center; column-gap: 72px; align-items: center;
   min-height: 560px; padding: 80px 48px 60px; max-width: 1340px; margin: 0 auto;
 }
 .home__main { display: flex; flex-direction: column; justify-content: center; }
