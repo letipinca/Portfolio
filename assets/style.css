@@ -556,3 +556,76 @@ body.intro-played .home__sectors {
   .intro { display: none; }
   .main { opacity: 1; animation: none; }
 }
+
+/* ── Production Lab: concept → references → result flow ── */
+.flow {
+  position: relative; left: 50%; transform: translateX(-50%);
+  width: min(1260px, calc(100vw - 96px));
+  display: grid; grid-template-columns: minmax(0, 1fr) 30px minmax(0, .82fr) 30px minmax(0, 1.3fr);
+  gap: 18px; align-items: start; margin: 6px 0 64px;
+}
+.flow__k { font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
+.flow__cap { font-family: var(--serif); font-style: italic; font-size: 13px !important; line-height: 1.55 !important; color: var(--muted) !important; margin: 14px 0 0 !important; }
+.flow__arrow { align-self: center; text-align: center; font-family: var(--serif); font-size: 28px; color: #B8B2A4; padding-top: 30px; }
+.flow__stack { position: relative; aspect-ratio: 1.42 / 1.32; }
+.flow__page {
+  position: absolute; left: 0; width: 86%; display: block; background: #fff;
+  border: 1px solid #DAD4C8; box-shadow: 0 14px 28px -18px rgba(26,26,26,.35);
+  transition: transform .45s cubic-bezier(.16,1,.3,1), box-shadow .3s ease; cursor: zoom-in;
+}
+.flow__page img { display: block; width: 100%; }
+.flow__page--1 { top: 0; transform: rotate(-2.5deg); z-index: 1; }
+.flow__page--2 { top: 16%; left: 7%; transform: rotate(1.2deg); z-index: 2; }
+.flow__page--3 { top: 32%; left: 14%; transform: rotate(-.6deg); z-index: 3; }
+.flow__stack:hover .flow__page--1 { transform: translate(-4%, -4%) rotate(-4deg); }
+.flow__stack:hover .flow__page--3 { transform: translate(4%, 6%) rotate(1deg); }
+.flow__page:hover { z-index: 5; box-shadow: 0 22px 40px -18px rgba(26,26,26,.45); }
+.flow__refs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.flow__ref { position: relative; display: block; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 3px; background: #ECE8DF; }
+.flow__ref img { width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(.85); transition: transform .5s ease, filter .3s; }
+.flow__ref:hover img { transform: scale(1.04); filter: saturate(1); }
+.flow__ref span {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 9px 8px;
+  background: linear-gradient(transparent, rgba(20,20,20,.72)); color: #fff; font-size: 9.5px; letter-spacing: .03em;
+}
+.flow__ref span em { display: block; font-family: var(--serif); font-size: 12.5px; letter-spacing: 0; margin-top: 2px; }
+.flow__finals { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.flow__finals figure, .outs figure { margin: 0; }
+.flow__finals video {
+  width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block; border-radius: 3px; background: #1a1a1a; cursor: pointer;
+  box-shadow: 0 16px 30px -18px rgba(26,26,26,.5);
+}
+.flow__finals figcaption, .outs figcaption { font-family: var(--serif); font-size: 13px; line-height: 1.3; margin-top: 8px; color: var(--ink); }
+.flow__finals figcaption em { display: block; font-family: 'DM Sans', sans-serif; font-style: normal; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-top: 3px; }
+.concepts { margin: 6px 0 22px; padding-left: 0; list-style: none; counter-reset: c; }
+.concepts li { counter-increment: c; position: relative; padding-left: 34px; font-size: 14px; font-weight: 300; line-height: 1.8; color: #555; margin-bottom: 10px; }
+.concepts li::before { content: "0" counter(c); position: absolute; left: 0; top: 1px; font-family: var(--serif); font-size: 15px; color: var(--accent); }
+.concepts b { font-weight: 500; color: var(--ink); }
+.sched { width: 100%; border-collapse: collapse; margin: 8px 0 24px; font-size: 12.5px; }
+.sched th { text-align: left; font-weight: 400; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); padding: 0 12px 10px 0; border-bottom: 1px solid var(--ink); }
+.sched td { padding: 11px 12px 11px 0; border-bottom: 1px solid #DDD8CE; vertical-align: top; color: #555; line-height: 1.55; }
+.sched td:first-child { font-family: var(--serif); font-size: 14px; color: var(--ink); white-space: nowrap; width: 130px; }
+.sched td:last-child { white-space: nowrap; color: var(--accent); width: 60px; }
+.outs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; max-width: 520px; margin: 10px 0 30px; }
+.outs video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block; border-radius: 3px; background: #1a1a1a; }
+@media (max-width: 960px) {
+  .flow { left: 0; transform: none; width: 100%; grid-template-columns: 1fr; gap: 10px; }
+  .flow__arrow { transform: rotate(90deg); padding: 4px 0; }
+  .flow__stack { max-width: 520px; }
+}
+
+.flow__reffig { margin: 0; }
+.credit { font-family: var(--serif); font-style: italic; font-size: 11px; color: var(--muted); margin-top: 5px; line-height: 1.3; }
+.flow__finals .credit { margin-top: 4px; }
+.flow__finals { gap: 14px; }
+.flow__finals--one { grid-template-columns: minmax(0, 300px); justify-content: start; }
+.shows { display: grid; grid-template-columns: minmax(0, 1fr) 500px; gap: 36px; align-items: start; }
+.shows__text { margin: 0 !important; }
+.me { position: relative; display: grid; grid-template-columns: 170px 1fr; column-gap: 16px; }
+.me__img { margin: 0; grid-column: 1; grid-row: 1; }
+.me__img img { width: 170px; display: block; border-radius: 3px; box-shadow: 0 16px 30px -18px rgba(26,26,26,.45); }
+.me__arrow { position: absolute; left: 90px; top: 80px; width: 160px; height: 110px; color: var(--accent); z-index: 2; filter: drop-shadow(0 0 1.2px #fff) drop-shadow(0 0 1.2px #fff); }
+.me__note { grid-column: 2; grid-row: 1; padding: 152px 0 0 50px; }
+.me__text { font-family: var(--serif) !important; font-style: italic; font-size: 22px !important; line-height: 1.2 !important; color: var(--accent) !important; margin: 0 0 6px !important; }
+.me__sub { font-size: 11.5px !important; line-height: 1.6 !important; color: var(--muted) !important; margin: 0 !important; }
+@media (max-width: 960px) { .shows { grid-template-columns: 1fr; } .me { max-width: 420px; } .me__text { font-size: 19px !important; } }
