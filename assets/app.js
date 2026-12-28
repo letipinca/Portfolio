@@ -142,6 +142,18 @@
   var dType = document.querySelector("[data-detail-type]");
   var dTypeFact = dType ? dType.closest(".fact--type") : null;
 
+  function syncFlow() {
+    var refs = dBody.querySelectorAll(".flow__ref");
+    var v = dBody.querySelector(".flow__finals--one video");
+    if (!v || refs.length < 2) return;
+    if (window.innerWidth <= 960) { v.style.height = ""; v.style.width = ""; return; }
+    var top = refs[0].getBoundingClientRect().top;
+    var bottom = refs[refs.length - 1].getBoundingClientRect().bottom;
+    var h = Math.round(bottom - top);
+    if (h > 0) { v.style.height = h + "px"; v.style.width = Math.round(h * 9 / 16) + "px"; }
+  }
+  window.addEventListener("resize", syncFlow);
+
   function openDetail(id) {
     var info = content[id];
     if (!info) return;
@@ -229,6 +241,19 @@
         dBody.appendChild(wrap);
       }
     });
+
+    Array.prototype.slice.call(dBody.querySelectorAll("[data-open-detail]")).forEach(function (el) {
+      el.addEventListener("click", function (e) {
+        e.preventDefault();
+        openDetail(el.dataset.openDetail);
+        window.scrollTo(0, 0);
+      });
+    });
+
+    Array.prototype.slice.call(dBody.querySelectorAll(".flow__ref img")).forEach(function (im) {
+      if (!im.complete) im.addEventListener("load", syncFlow);
+    });
+    requestAnimationFrame(syncFlow);
 
     Array.prototype.slice.call(dBody.querySelectorAll("[data-detail-contact]")).forEach(function (el) {
       el.addEventListener("click", function (e) {
