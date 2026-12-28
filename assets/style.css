@@ -636,3 +636,13 @@ body.intro-played .home__sectors {
 .endcta__next a, .endcta__alt a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(46,74,62,.35); transition: border-color .25s; cursor: pointer; }
 .endcta__next a:hover, .endcta__alt a:hover { border-color: var(--accent); }
 .endcta__alt { font-family: var(--serif) !important; font-style: italic; font-size: 15px !important; color: var(--muted) !important; margin: 0 !important; }
+
+.row--thumb { grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 24px; }
+.row--thumb .row__main { flex: 1; }
+.row__thumb {
+  width: 104px; aspect-ratio: 9 / 16; object-fit: cover; flex: none; border-radius: 3px; display: block;
+  box-shadow: 0 12px 24px -16px rgba(26,26,26,.45); transition: transform .4s cubic-bezier(.16,1,.3,1);
+}
+.row--thumb:hover .row__thumb { transform: scale(1.03); }
+.row--thumb .row__meta { align-self: flex-start; padding-top: 6px; }
+@media (max-width: 640px) { .row__thumb { width: 76px; } .row--thumb { gap: 14px; } }
